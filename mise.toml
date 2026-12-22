@@ -1,0 +1,7 @@
+# Toolchain for Ding and Done.
+# Install everything listed here with:  mise install
+
+[tools]
+# Node 26 is the current LTS line. Pinned exactly so every machine and
+# CI runner builds on the same runtime.
+node = "26.15.1"
